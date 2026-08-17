@@ -97,7 +97,7 @@ func BuildLagMatrix(target, predictor []float64, lag int) ([][]float64, []float6
 	if lag >= n {
 		return nil, nil, fmt.Errorf("lag %d >= series length %d", lag, n)
 	}
-	m := n - lag - 1
+	m := n - lag
 	X := make([][]float64, m)
 	Y := make([]float64, m)
 	for i := 0; i < m; i++ {
